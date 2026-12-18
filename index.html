@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css?family=Inter:wght@100;200;300;400;500;600;700;800;900"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <title>EduCalc - Student Grade Calculator</title>
+  </head>
+
+  <body>
+    <!-- NAVIGATION BAR -->
+    <section>
+      <nav>
+        <i class="fa-solid fa-graduation-cap"></i>
+
+        <h1 class="nav-txt">Edu<span>Calc</span></h1>
+
+        <ul>
+          <li>Calculate</li>
+          <li>Check</li>
+          <li>Now</li>
+        </ul>
+      </nav>
+    </section>
+
+    <!-- HEADING -->
+    <section>
+      <div class="heading">
+        <h1>Student Grade Calculator</h1>
+        <p>Enter your details and scores to calculate your academic performance.</p>
+      </div>
+    </section>
+
+    <!-- MAIN CONTAINER -->
+    <section>
+      <main class="container">
+        <!-- FIRST BOX: STUDENT INFORMATION -->
+        <div class="first-container">
+          <!-- STUDENT DETAILS -->
+          <div class="head">
+            <span class="user-container">
+              <i class="fa-solid fa-user"></i>
+            </span>
+
+            <p>Student Information</p>
+          </div>
+
+          <div class="input-group">
+            <input type="text" id="studentName" placeholder="Enter your name..." />
+          </div>
+
+          <hr />
+
+          <!-- SUBJECT SCORES -->
+          <div class="head">
+            <span class="user-container">
+              <i class="fa-solid fa-bars"></i>
+            </span>
+
+            <p>Subject Scores</p>
+          </div>
+
+          <div class="form-container">
+            <div class="form-row">
+              <label for="math">Mathematics</label>
+              <input type="number" id="math" placeholder="0 - 100" maxlength="100" required/>
+            </div>
+
+            <div class="form-row">
+              <label for="english">English</label>
+              <input type="number" id="english" placeholder="0 - 100" maxlength="100" required/>
+            </div>
+
+            <div class="form-row">
+              <label for="biology">Biology</label>
+              <input type="number" id="biology" placeholder="0 - 100" maxlength="100" required/>
+            </div>
+
+            <div class="form-row">
+              <label for="chemistry">Chemistry</label>
+              <input type="number" id="chemistry" placeholder="0 - 100"maxlength="100" required />
+            </div>
+
+            <div class="form-row">
+              <label for="physics">Physics</label>
+              <input type="number" id="physics" placeholder="0 - 100" maxlength="100" required/>
+            </div>
+          </div>
+
+          <!-- BUTTONS -->
+          <div class="btn-container">
+            <button id="calBtn">
+              <i class="fa-solid fa-calculator"></i>
+              Calculate Result
+            </button>
+
+            <button id="reset">
+              <i class="fa-solid fa-rotate"></i>
+              Reset
+            </button>
+          </div>
+        </div>
+
+        <!-- SECOND BOX: RESULT -->
+        <aside class="second-container">
+          <div class="result-heading">
+            <span class="trophy-container">
+              <i class="fa-solid fa-trophy"></i>
+            </span>
+
+            <h2>Your Result</h2>
+          </div>
+
+          <div class="result-details">
+            <p>
+              Total Score:
+              <span id="totalScore">—</span>
+            </p>
+
+            <p>
+              Average Score:
+              <span id="averageScore">—</span>
+            </p>
+
+            <p>
+              Grade:
+              <span id="grade">—</span>
+            </p>
+
+            <p>
+              Remark:
+              <span id="remark">—</span>
+            </p>
+          </div>
+
+          <div class="result-message">
+            <i class="fa-solid fa-circle-info"></i>
+
+            <p>Enter your details and click 'Calculate Result' to see your grade.</p>
+          </div>
+        </aside>
+      </main>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2025 EduCalc. All rights reserved.</p>
+
+      <div>
+        <span>Learn</span>
+        <span>•</span>
+        <span>Improve</span>
+        <span>•</span>
+        <span>Excel</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
